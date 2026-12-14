@@ -5,9 +5,4 @@ side = "both"
 [download]
 hash-format = "sha1"
 hash = "b01953c1a0d069a8318e871490a388b5df7b8960"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 8661357
-project-id = 243707
+url = "https://edge.forgecdn.net/files/8661/357/tombstone-neoforge-1.21.1-9.5.5.jar"

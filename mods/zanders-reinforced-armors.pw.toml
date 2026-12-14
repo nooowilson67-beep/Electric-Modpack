@@ -5,9 +5,4 @@ side = "both"
 [download]
 hash-format = "sha1"
 hash = "058c0c7a6d70a2b023e9aac33ebbff8a053a8d16"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 8713245
-project-id = 1402764
+url = "https://edge.forgecdn.net/files/8713/245/ZReinforcedArmors-NeoForge-1.21.1-1.0.6.jar"

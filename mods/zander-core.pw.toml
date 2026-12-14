@@ -5,9 +5,4 @@ side = "both"
 [download]
 hash-format = "sha1"
 hash = "f3d62218113f613194fb460a5b91613db65832f6"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 8638282
-project-id = 1402698
+url = "https://edge.forgecdn.net/files/8638/282/ZCore-NeoForge-1.21.1-1.0.8.jar"
