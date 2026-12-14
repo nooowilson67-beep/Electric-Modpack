@@ -1,8 +1,8 @@
 name = "Electric Animal Garden Owl Compatibility"
-filename = "Electric-Animal-Garden-Owl-Compat-1.0.0.jar"
+filename = "Electric-Animal-Garden-Owl-Compat-1.0.1.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "0cb465c19de8c5a02852c9ce5977dfa9454128dc"
-url = "https://github.com/nooowilson67-beep/Electric-Modpack/releases/download/electric-animal-garden-owl-compat-1.0.0/Electric-Animal-Garden-Owl-Compat-1.0.0.jar"
+hash = "9455c2dd64d2f5c6268481159d41035dbc051e0d"
+url = "https://github.com/nooowilson67-beep/Electric-Modpack/releases/download/electric-animal-garden-owl-compat-1.0.1/Electric-Animal-Garden-Owl-Compat-1.0.1.jar"

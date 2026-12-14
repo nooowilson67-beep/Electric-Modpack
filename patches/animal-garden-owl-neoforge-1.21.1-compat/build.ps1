@@ -1,7 +1,7 @@
 param(
     [Parameter(Mandatory=$true)][string]$OwlJar,
     [string]$MinecraftRoot = (Join-Path $env:APPDATA '.minecraft'),
-    [string]$OutputJar = (Join-Path $PSScriptRoot '..\..\Electric-Animal-Garden-Owl-Compat-1.0.0.jar')
+    [string]$OutputJar = (Join-Path $PSScriptRoot '..\..\Electric-Animal-Garden-Owl-Compat-1.0.1.jar')
 )
 $ErrorActionPreference = 'Stop'
 $sourceRoot = Join-Path $PSScriptRoot 'src'
@@ -26,7 +26,7 @@ $stub = "package net.neoforged.api.distmarker; public enum Dist { CLIENT, DEDICA
 & $javac -proc:none -encoding UTF-8 -d $stubClasses $stubSource
 if ($LASTEXITCODE -ne 0) { throw 'Failed to compile compile-time Dist stub.' }
 $cp = @($stubClasses,$loader,$bus,$neo,$mc,$OwlJar) -join ';'
-$javaSources = @((Join-Path $sourceRoot 'com\electric\compat\owl\ElectricOwlCompat.java'),(Join-Path $sourceRoot 'com\electric\compat\owl\OwlClientRegistration.java'))
+$javaSources = @((Join-Path $sourceRoot 'com\electric\compat\owl\ElectricOwlCompat.java'))
 & $javac -proc:none -encoding UTF-8 -classpath $cp -d $classes $javaSources
 if ($LASTEXITCODE -ne 0) { throw 'Failed to compile Electric Owl compatibility mod.' }
 if (Test-Path (Join-Path $classes 'net\neoforged\api\distmarker\Dist.class')) { throw 'Compile-only stub leaked into output classes.' }

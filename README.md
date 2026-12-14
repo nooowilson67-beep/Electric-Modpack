@@ -1,4 +1,4 @@
-# Electric — cliente Minecraft 1.21.1 NeoForge
+# Electric â€” cliente Minecraft 1.21.1 NeoForge
 
 Repositorio Packwiz para distribuir el perfil cliente de **Electric** y sincronizar sus cambios mediante **PackUpdater 1.7.0**.
 
@@ -11,29 +11,29 @@ Repositorio Packwiz para distribuir el perfil cliente de **Electric** y sincroni
 
 ## Actualizaciones
 
-PackUpdater está declarado en `mods/packupdater.pw.toml` y su configuración está en `config/packupdater.properties`. La URL configurada apunta al manifiesto público:
+PackUpdater estÃ¡ declarado en `mods/packupdater.pw.toml` y su configuraciÃ³n estÃ¡ en `config/packupdater.properties`. La URL configurada apunta al manifiesto pÃºblico:
 
 `https://raw.githubusercontent.com/nooowilson67-beep/Electric-Modpack/main/pack.toml`
 
-La instalación inicial requiere instalar el perfil y PackUpdater una vez. En los siguientes arranques PackUpdater consulta el manifiesto y sincroniza los archivos antes de entrar al juego.
+La instalaciÃ³n inicial requiere instalar el perfil y PackUpdater una vez. En los siguientes arranques PackUpdater consulta el manifiesto y sincroniza los archivos antes de entrar al juego.
 
 ## Contenido
 
-- `pack.toml` y `index.toml`: manifiesto e índice Packwiz.
+- `pack.toml` y `index.toml`: manifiesto e Ã­ndice Packwiz.
 - `mods/*.pw.toml`: 168 mods del perfil y PackUpdater, con fuentes, hashes y destino cliente/servidor.
-- `config/`: configuración compartida del perfil.
+- `config/`: configuraciÃ³n compartida del perfil.
 - `resourcepacks/`: paquetes de recursos incluidos en el perfil.
 - `licenses/`: licencias de mcbuild Live y los parches de compatibilidad de Icy Better Horses y Wakes.
 
-Los JAR de los mods no se versionan en Git. Packwiz los descarga desde sus proveedores usando los metadatos y hashes. El JAR `mcbuild_live-1.0.0.jar`, que no tiene distribución de Modrinth/CurseForge identificada, está publicado como asset del release [mcbuild-live-v1.0.0](https://github.com/nooowilson67-beep/Electric-Modpack/releases/tag/mcbuild-live-v1.0.0), con atribución al proyecto fuente MIT.
+Los JAR de los mods no se versionan en Git. Packwiz los descarga desde sus proveedores usando los metadatos y hashes. El JAR `mcbuild_live-1.0.0.jar`, que no tiene distribuciÃ³n de Modrinth/CurseForge identificada, estÃ¡ publicado como asset del release [mcbuild-live-v1.0.0](https://github.com/nooowilson67-beep/Electric-Modpack/releases/tag/mcbuild-live-v1.0.0), con atribuciÃ³n al proyecto fuente MIT.
 
 ## Notas importantes
 
-- Dos manifiestos declaran mods solo de servidor: Chunk Claim y Lithostitched. Packwiz no los instalará en el cliente.
-- El inventario del servidor contiene otros mods que no forman parte del perfil cliente L9; este repositorio no reemplaza ni actualiza por sí solo la instalación del servidor.
-- Icy's Better Horses está fijado a la versión parcheada de Electric. Lithostitched es exclusivamente de servidor y no se instala en el perfil cliente.
+- Dos manifiestos declaran mods solo de servidor: Chunk Claim y Lithostitched. Packwiz no los instalarÃ¡ en el cliente.
+- El inventario del servidor contiene otros mods que no forman parte del perfil cliente L9; este repositorio no reemplaza ni actualiza por sÃ­ solo la instalaciÃ³n del servidor.
+- Icy's Better Horses estÃ¡ fijado a la versiÃ³n parcheada de Electric. Lithostitched es exclusivamente de servidor y no se instala en el perfil cliente.
 - `mcbuild_live` necesita su servicio externo de backend/API configurado para funcionar. Publicar el mod no despliega ese servicio.
-- El pack está preparado para sincronización, pero falta validar una instalación limpia y un arranque real en un cliente antes de distribuirlo a jugadores.
+- El pack estÃ¡ preparado para sincronizaciÃ³n, pero falta validar una instalaciÃ³n limpia y un arranque real en un cliente antes de distribuirlo a jugadores.
 
 ## Mantenimiento
 
@@ -46,20 +46,20 @@ git commit -m "Update Electric modpack"
 git push
 ```
 
-No cambiar la versión de Minecraft o NeoForge sin probar primero cliente y servidor.
+No cambiar la versiÃ³n de Minecraft o NeoForge sin probar primero cliente y servidor.
 ### Electric patched Icy's Better Horses
 
 The profile deliberately pins an unofficial Electric compatibility derivative instead of the upstream Modrinth file. Its binary is delivered from the [Electric Fix release](https://github.com/nooowilson67-beep/Electric-Modpack/releases/tag/electric-icys-better-horses-fix-v2.1.7), with a fixed SHA-1 in `mods/icys-better-horses.pw.toml`. The build is not official and is not affiliated with Icywhenhot. Original attribution and the Bare Minimum License v1.0 are preserved in `licenses/icy-better-horses-BML.txt`. The derivative changes `VehicleStepMixin.class` and `icys-better-horses.mixins.json` relative to upstream 2.1.7.
 
-### Wakes Reforged — early-config fix
+### Wakes Reforged â€” early-config fix
 
 The profile replaces upstream Wakes Reforged 1.4.1 with an unofficial community patch by florianfinn. It fixes the early WakeHandler config read that crashes when NeoForge has not loaded the client config yet. The patch changes only WakeHandler.class in executable code and keeps the managed filename so Packwiz replaces, rather than duplicates, the original JAR. The patched binary and notice are published in the [Electric Wakes fix release](https://github.com/nooowilson67-beep/Electric-Modpack/releases/tag/electric-wakes-early-config-fix-v1.4.1). Source and patcher: https://github.com/florianfinn/Wakes/tree/fix/1.21.1-early-config. License: GPL-3.0, copied to licenses/wakes-reforged-early-config-fix-GPL-3.0.txt. Original work: Project8gbDeRam, Goby56 and contributors.
 
 
-### Platform 1.4.2 — config timing fix
+### Platform 1.4.2 â€” config timing fix
 
 Electric pins an unofficial LGPL-3.0-compatible Platform 1.4.2 NeoForge build. It makes the NeoForge config adapter return the declared default only if a config value is accessed before NeoForge has loaded it; configured values are used normally afterward. VanillaBackport 1.2.2 itself remains the unmodified official JAR. The replacement class source, notice and license are in patches/platform-neoforge-1.4.2/ and licenses/Platform-LGPL-3.0.txt. The patched binary is in the [Electric Platform config-safe release](https://github.com/nooowilson67-beep/Electric-Modpack/releases/tag/electric-platform-config-safe-1.4.2). Upstream project: https://github.com/ItsBlackGear/Platform. This unofficial build is not endorsed by ItsBlackGear.
 
-### Animal Garden - Owl — NeoForge 1.21.1 compatibility
+### Animal Garden - Owl â€” NeoForge 1.21.1 compatibility
 
 The official Animal Garden - Owl 1.2.2 NeoForge build subscribes its client renderer callbacks to the wrong event bus. This leaves `animalgarden_owl:owl#main` unregistered, and the player renderer then crashes while creating the shoulder layer. Electric includes a small client-only compatibility add-on that forwards the original mod's public `ClientInit` layer and renderer registration callbacks on the NeoForge MOD bus. The original Owl JAR remains unmodified and continues to be obtained from its official CurseForge source. The compatibility add-on is declared as `side = "client"`, so servers do not need it. Its source, MIT license and build helper are in `patches/animal-garden-owl-neoforge-1.21.1-compat/` and `licenses/electric-owl-compat-MIT.txt`. Release: https://github.com/nooowilson67-beep/Electric-Modpack/releases/tag/electric-animal-garden-owl-compat-1.0.0.

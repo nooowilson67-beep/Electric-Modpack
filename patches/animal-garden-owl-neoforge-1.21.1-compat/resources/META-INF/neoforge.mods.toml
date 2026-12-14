@@ -4,10 +4,10 @@ license="MIT"
 
 [[mods]]
 modId="electric_owl_compat"
-version="1.0.0"
+version="1.0.1"
 displayName="Electric Animal Garden Owl Compatibility"
 authors="Electric Modpack"
-description='''Registers Animal Garden - Owl client model layers and entity renderers on the correct NeoForge MOD event bus for Minecraft 1.21.1.'''
+description='''Registers Animal Garden - Owl client model layers and entity renderers directly on the NeoForge MOD event bus for Minecraft 1.21.1.'''
 
 [[dependencies.electric_owl_compat]]
 modId="neoforge"

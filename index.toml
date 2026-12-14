@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "d580812fac1e2e91b3449310dd2fcabfe59fca625b3878c5d91e55dc7b06f779"
+hash = "f7929f7024693428a047638cee70701caa1138a3f8067211368ea262da068b28"
 
 [[files]]
 file = "config/CustomNpcs.cfg"
@@ -1793,7 +1793,7 @@ metafile = true
 
 [[files]]
 file = "mods/electric-animal-garden-owl-compat.pw.toml"
-hash = "68bd2116d5be38d3b644e1b11055f07179ddd84fcf3fa9c73c5759d3a5b0688f"
+hash = "d1236d0d2edf50f858615fcadd04098c39c1737f06c99313f9bbd83a5c6c7a25"
 metafile = true
 
 [[files]]
