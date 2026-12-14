@@ -1114,7 +1114,7 @@ hash = "ed5963ab9132632e89ea83f63f992f793f102d114b77938514d89d255a5754f7"
 
 [[files]]
 file = "config/packupdater.properties"
-hash = "aa8ce75fc6b1e14510f091713cb235cbbd5bfee8fb8c824da1684d790d055748"
+hash = "58edd44bd5d7bed2b457d980a5b68459e2df69b68dc0c3c52f9060822a582c31"
 
 [[files]]
 file = "config/pehkui-client.toml"
