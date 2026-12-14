@@ -1,0 +1,13 @@
+name = "Icy's Better Horses"
+filename = "icys-better-horses-2.1.7-neo-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f415a8c4696a29ab88a16832c9bbc1b00ecf284c"
+url = "https://cdn.modrinth.com/data/XlUm5I57/versions/vfSQ99Gl/icys-better-horses-2.1.7-neo-1.21.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "XlUm5I57"
+version = "vfSQ99Gl"

@@ -1,6 +1,6 @@
 name = "Shoulder Surfing Reloaded"
 filename = "ShoulderSurfing-NeoForge-1.21.1-4.11.0.jar"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

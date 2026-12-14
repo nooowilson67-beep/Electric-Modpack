@@ -1,0 +1,14 @@
+name = "mcbuild Live"
+filename = "mcbuild_live-1.0.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "8991321f3de5f553e9d084939af774e6010dec1c"
+url = "https://github.com/nooowilson67-beep/Electric-Modpack/releases/download/mcbuild-live-v1.0.0/mcbuild_live-1.0.0.jar"
+
+[update]
+[update.github]
+slug = "nooowilson67-beep/Electric-Modpack"
+tag = "mcbuild-live-v1.0.0"
+regex = "^mcbuild_live-1\\.0\\.0\\.jar$"

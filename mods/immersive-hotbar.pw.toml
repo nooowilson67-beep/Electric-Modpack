@@ -1,6 +1,6 @@
 name = "Immersive Hotbar"
 filename = "immersivehotbar-1.2.2-neoforge-1.21-1.21.1.jar"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

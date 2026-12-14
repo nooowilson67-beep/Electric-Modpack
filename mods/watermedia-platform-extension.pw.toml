@@ -1,6 +1,6 @@
 name = "WATERMeDIA: Platform Extension (OBSOLETE)"
 filename = "watermedia_youtube_plugin-2.1.2.jar"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

@@ -1,9 +1,11 @@
-﻿mods/*.jar
+mods/*.jar
 *.mrpack
 *.log
 crash-reports/
 logs/
 saves/
 screenshots/
+_verify/
+_packupdater_assets/
 .DS_Store
 Thumbs.db

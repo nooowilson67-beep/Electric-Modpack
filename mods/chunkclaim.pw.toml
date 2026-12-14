@@ -1,0 +1,13 @@
+name = "Chunk claim Mod"
+filename = "chunkclaim-1.1.1.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "30c01567d8aaaafa687fd5f2ead0fd35ca08bf0c"
+url = "https://cdn.modrinth.com/data/CdOP7Xnh/versions/1EZ8aih8/chunkclaim-1.1.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "CdOP7Xnh"
+version = "1EZ8aih8"

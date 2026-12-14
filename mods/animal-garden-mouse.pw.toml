@@ -1,6 +1,6 @@
 name = "Animal Garden - Mouse"
 filename = "animalgarden-mouse-1.0.3-neoforge-1.21.1-21.1.213.jar"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

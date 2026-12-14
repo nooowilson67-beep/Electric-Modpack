@@ -1,6 +1,6 @@
 name = "CustomSkinLoader"
 filename = "CustomSkinLoader_ForgeV3-14.27.jar"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

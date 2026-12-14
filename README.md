@@ -1,36 +1,43 @@
-﻿# Electric — modpack 1.21.1 NeoForge
+# Electric — cliente Minecraft 1.21.1 NeoForge
 
-Repositorio de distribución del modpack Electric mediante Packwiz y PackUpdater.
+Repositorio Packwiz para distribuir el perfil cliente de **Electric** y sincronizar sus cambios mediante **PackUpdater 1.7.0**.
 
-## Estado
-
-**Preparación inicial — todavía no distribuir a jugadores.** Hay 157 manifiestos Packwiz listos, pero quedan 12 JAR del perfil sin metadatos de descarga verificados y falta auditar los campos `side` cliente/servidor. No se publican binarios `.jar` en este repositorio.
-
-## Base
+## Compatibilidad
 
 - Minecraft 1.21.1
 - NeoForge 21.1.264
-- Packwiz 1.1.0
+- Packwiz format 1.1.0
 - PackUpdater 1.7.0
 
-## Actualización automática
+## Actualizaciones
 
-`config/packupdater.properties` apunta al manifiesto `pack.toml` de este repositorio. PackUpdater consulta ese manifiesto antes de cargar los mods, descarga los cambios y valida los archivos con hashes Packwiz.
-
-URL del manifiesto:
+PackUpdater está declarado en `mods/packupdater.pw.toml` y su configuración está en `config/packupdater.properties`. La URL configurada apunta al manifiesto público:
 
 `https://raw.githubusercontent.com/nooowilson67-beep/Electric-Modpack/main/pack.toml`
 
-## Estructura
+La instalación inicial requiere instalar el perfil y PackUpdater una vez. En los siguientes arranques PackUpdater consulta el manifiesto y sincroniza los archivos antes de entrar al juego.
 
-- `pack.toml`, `index.toml`: manifiesto e índice Packwiz.
-- `mods/*.pw.toml`: metadatos y fuentes de descarga; los JAR no se versionan.
-- `config/`: configuración compartida del pack.
-- `resourcepacks/`: paquetes de recursos del perfil.
+## Contenido
+
+- `pack.toml` y `index.toml`: manifiesto e índice Packwiz.
+- `mods/*.pw.toml`: 168 mods del perfil y PackUpdater, con fuentes, hashes y destino cliente/servidor.
+- `config/`: configuración compartida del perfil.
+- `resourcepacks/`: paquetes de recursos incluidos en el perfil.
+- `licenses/`: licencia MIT del artefacto mcbuild Live.
+
+Los JAR de los mods no se versionan en Git. Packwiz los descarga desde sus proveedores usando los metadatos y hashes. El JAR `mcbuild_live-1.0.0.jar`, que no tiene distribución de Modrinth/CurseForge identificada, está publicado como asset del release [mcbuild-live-v1.0.0](https://github.com/nooowilson67-beep/Electric-Modpack/releases/tag/mcbuild-live-v1.0.0), con atribución al proyecto fuente MIT.
+
+## Notas importantes
+
+- Dos manifiestos declaran mods solo de servidor: Chunk Claim y Lithostitched. Packwiz no los instalará en el cliente.
+- El inventario del servidor contiene otros mods que no forman parte del perfil cliente L9; este repositorio no reemplaza ni actualiza por sí solo la instalación del servidor.
+- Los JAR locales de Icy's Better Horses y Lithostitched no coinciden byte a byte con sus versiones oficiales publicadas. Los metadatos apuntan a las versiones oficiales; la primera sincronización reemplazará esos archivos locales modificados cuando corresponda.
+- `mcbuild_live` necesita su servicio externo de backend/API configurado para funcionar. Publicar el mod no despliega ese servicio.
+- El pack está preparado para sincronización, pero falta validar una instalación limpia y un arranque real en un cliente antes de distribuirlo a jugadores.
 
 ## Mantenimiento
 
-Desde esta carpeta, después de resolver y añadir metadatos de los mods:
+Desde esta carpeta:
 
 ```powershell
 packwiz refresh
@@ -39,4 +46,4 @@ git commit -m "Update Electric modpack"
 git push
 ```
 
-No cambiar Minecraft/NeoForge sin probarlo primero en el cliente y el servidor.
+No cambiar la versión de Minecraft o NeoForge sin probar primero cliente y servidor.

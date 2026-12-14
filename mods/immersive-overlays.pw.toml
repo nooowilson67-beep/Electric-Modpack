@@ -1,6 +1,6 @@
 name = "Immersive Overlays"
 filename = "immersiveoverlays-1.8.5+1.21.1-neoforge.jar"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"
