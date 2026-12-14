@@ -9,3 +9,7 @@ _verify/
 _packupdater_assets/
 .DS_Store
 Thumbs.db
+patches/**/build/
+patches/**/classes/
+patches/**/stub-classes/
+patches/**/compile-stubs-classes/

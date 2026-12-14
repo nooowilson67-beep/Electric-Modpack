@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "d0d6eba9ee01e0be49f852ed4d0c05ee794974eb19bd221c8e8407848acaaebe"
+hash = "d580812fac1e2e91b3449310dd2fcabfe59fca625b3878c5d91e55dc7b06f779"
 
 [[files]]
 file = "config/CustomNpcs.cfg"
@@ -1417,6 +1417,10 @@ file = "licenses/Platform-LGPL-3.0.txt"
 hash = "9e332ec38cdad9b1847879065baa07699c1b3804e8258927f523e5d816b0b145"
 
 [[files]]
+file = "licenses/electric-owl-compat-MIT.txt"
+hash = "8fe762591951d37274d1311d4ed3ab394c9eb00a49f2f3c66b62cd8032c12ce1"
+
+[[files]]
 file = "licenses/icy-better-horses-BML.txt"
 hash = "9493f498ddf729b085d87ddad2c2509d980af0d9153d1a7aac72a97f1950971a"
 
@@ -1785,6 +1789,11 @@ metafile = true
 [[files]]
 file = "mods/dragonss.pw.toml"
 hash = "1840020c71c9af8cdd98c10e9b6a2c3b3b295bd979aa9ca8ca1ee756354ad39a"
+metafile = true
+
+[[files]]
+file = "mods/electric-animal-garden-owl-compat.pw.toml"
+hash = "68bd2116d5be38d3b644e1b11055f07179ddd84fcf3fa9c73c5759d3a5b0688f"
 metafile = true
 
 [[files]]
