@@ -1717,7 +1717,7 @@ metafile = true
 
 [[files]]
 file = "mods/corail-tombstone.pw.toml"
-hash = "8c57bb2cac264c450edd3172ed11946b798970c8dcab6e3ee309d0f58cbe75d4"
+hash = "7b8210cc177cb1d09b99563334e7f28715f4431b857dc0dd11b2383cb087d847"
 metafile = true
 
 [[files]]
@@ -1727,7 +1727,7 @@ metafile = true
 
 [[files]]
 file = "mods/craftable-uncraftable-items.pw.toml"
-hash = "a48415943690999fac2426e98e4d37a1d09a9a5782357034c3526f60d3c004f0"
+hash = "051e1f83e4a62514b1fbce9afd42c1fa92c64a918280071ddb3d6db8f5cf00a0"
 metafile = true
 
 [[files]]
@@ -1792,7 +1792,7 @@ metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "f7cb415a517610cc13739f46664498da1e2cf5b6a90c4a08abd31c785f5e96a1"
+hash = "d0b5cdd4d838fa5750a83467c60132ece47af29444345c791cd59d4862a787f2"
 metafile = true
 
 [[files]]
@@ -1892,7 +1892,7 @@ metafile = true
 
 [[files]]
 file = "mods/hybrid-api.pw.toml"
-hash = "aaf4009310c9abde324781b55b3b6d41597864f01ffc222e01a0bc69b029a1f6"
+hash = "9c8c68c5e9d05bef011c95d4a0cfffdbd3e278685d6ce64a9dbd0675c9741ef5"
 metafile = true
 
 [[files]]
@@ -2012,7 +2012,7 @@ metafile = true
 
 [[files]]
 file = "mods/multiplayer-bosses.pw.toml"
-hash = "e78fb5ba6c73e2c5306fca62a85a99c4b215fa27c7b7d425d8d84b42cee232a7"
+hash = "1b14fd2b9f6bd7aaa451df7d11b53c036b0096c1045bf0fcb181b4e2331fd8f9"
 metafile = true
 
 [[files]]
@@ -2022,7 +2022,7 @@ metafile = true
 
 [[files]]
 file = "mods/mystics-biomes.pw.toml"
-hash = "46a1fecc4ead073f34716de72184690cbf81cb7bb7d70e34d47f26d57971176f"
+hash = "c130ec4d483a88d31332340e51d1c800d21c43d64da4406a2049a8177e740aae"
 metafile = true
 
 [[files]]
@@ -2057,7 +2057,7 @@ metafile = true
 
 [[files]]
 file = "mods/not-enough-animations.pw.toml"
-hash = "446f23c28bff80017749d25ad142b44d611077c3ab39b67846da41c1497f9c43"
+hash = "cf6b53df073566f58d7f2cfe86720d8d901947699c652aff4cbd4f2aa2fbd031"
 metafile = true
 
 [[files]]
@@ -2212,7 +2212,7 @@ metafile = true
 
 [[files]]
 file = "mods/waveycapes.pw.toml"
-hash = "d4accf0dfe15640418445790155489488373f65cbc9fbf9240b77e3fa1fd91e5"
+hash = "9512fd9625259e94c49e5a136ad4200ad5a5ac2e4944e8ffe7f34025f58faa16"
 metafile = true
 
 [[files]]
@@ -2257,12 +2257,12 @@ metafile = true
 
 [[files]]
 file = "mods/zander-core.pw.toml"
-hash = "36ffe9edc48c475967189eac37fe4a6a73c4b9424088bdbab971e710e6aea14f"
+hash = "b58c7ff495d43a9d05b73b739afb2536612fd934d618a277a6bc24f1a91984fa"
 metafile = true
 
 [[files]]
 file = "mods/zanders-reinforced-armors.pw.toml"
-hash = "fde76bb131ff6f1528d301fc3216d60b671f8ab26684f51c8de8657fce0fe88e"
+hash = "fe80320f41972b837a72bc2b5c37c594ddad811070af849c04b22ab95fa4cde4"
 metafile = true
 
 [[files]]
