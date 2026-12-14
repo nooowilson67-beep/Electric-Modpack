@@ -1,13 +1,8 @@
-name = "Wakes Reforged"
+name = "Wakes Reforged (Early Config Fix)"
 filename = "wakes-1.21.1-NeoForge-1.4.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "e55b63465e733b0faee50c9c336b82a5bca857a8"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 8657118
-project-id = 1223529
+hash = "7cd139ba5f6a32b5dffd1b43b9e81f1e55db0134"
+url = "https://github.com/nooowilson67-beep/Electric-Modpack/releases/download/electric-wakes-early-config-fix-v1.4.1/wakes-1.21.1-NeoForge-1.4.1-early-config-fix.jar"

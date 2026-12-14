@@ -1,0 +1,2 @@
+Community fork by florianfinn of Wakes Reforged by Project8gbDeRam, Goby56 and contributors. Fixes early config access in WakeHandler. Source and patcher: https://github.com/florianfinn/Wakes/tree/fix/1.21.1-early-config
+Original: https://www.curseforge.com/minecraft/mc-mods/wakes-reforged

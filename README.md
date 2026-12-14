@@ -23,7 +23,7 @@ La instalación inicial requiere instalar el perfil y PackUpdater una vez. En lo
 - `mods/*.pw.toml`: 168 mods del perfil y PackUpdater, con fuentes, hashes y destino cliente/servidor.
 - `config/`: configuración compartida del perfil.
 - `resourcepacks/`: paquetes de recursos incluidos en el perfil.
-- `licenses/`: licencia MIT del artefacto mcbuild Live.
+- `licenses/`: licencias de mcbuild Live y los parches de compatibilidad de Icy Better Horses y Wakes.
 
 Los JAR de los mods no se versionan en Git. Packwiz los descarga desde sus proveedores usando los metadatos y hashes. El JAR `mcbuild_live-1.0.0.jar`, que no tiene distribución de Modrinth/CurseForge identificada, está publicado como asset del release [mcbuild-live-v1.0.0](https://github.com/nooowilson67-beep/Electric-Modpack/releases/tag/mcbuild-live-v1.0.0), con atribución al proyecto fuente MIT.
 
@@ -31,7 +31,7 @@ Los JAR de los mods no se versionan en Git. Packwiz los descarga desde sus prove
 
 - Dos manifiestos declaran mods solo de servidor: Chunk Claim y Lithostitched. Packwiz no los instalará en el cliente.
 - El inventario del servidor contiene otros mods que no forman parte del perfil cliente L9; este repositorio no reemplaza ni actualiza por sí solo la instalación del servidor.
-- Los JAR locales de Icy's Better Horses y Lithostitched no coinciden byte a byte con sus versiones oficiales publicadas. Los metadatos apuntan a las versiones oficiales; la primera sincronización reemplazará esos archivos locales modificados cuando corresponda.
+- Icy's Better Horses está fijado a la versión parcheada de Electric. Lithostitched es exclusivamente de servidor y no se instala en el perfil cliente.
 - `mcbuild_live` necesita su servicio externo de backend/API configurado para funcionar. Publicar el mod no despliega ese servicio.
 - El pack está preparado para sincronización, pero falta validar una instalación limpia y un arranque real en un cliente antes de distribuirlo a jugadores.
 
@@ -50,3 +50,7 @@ No cambiar la versión de Minecraft o NeoForge sin probar primero cliente y serv
 ### Electric patched Icy's Better Horses
 
 The profile deliberately pins an unofficial Electric compatibility derivative instead of the upstream Modrinth file. Its binary is delivered from the [Electric Fix release](https://github.com/nooowilson67-beep/Electric-Modpack/releases/tag/electric-icys-better-horses-fix-v2.1.7), with a fixed SHA-1 in `mods/icys-better-horses.pw.toml`. The build is not official and is not affiliated with Icywhenhot. Original attribution and the Bare Minimum License v1.0 are preserved in `licenses/icy-better-horses-BML.txt`. The derivative changes `VehicleStepMixin.class` and `icys-better-horses.mixins.json` relative to upstream 2.1.7.
+
+### Wakes Reforged — early-config fix
+
+The profile replaces upstream Wakes Reforged 1.4.1 with an unofficial community patch by florianfinn. It fixes the early WakeHandler config read that crashes when NeoForge has not loaded the client config yet. The patch changes only WakeHandler.class in executable code and keeps the managed filename so Packwiz replaces, rather than duplicates, the original JAR. The patched binary and notice are published in the [Electric Wakes fix release](https://github.com/nooowilson67-beep/Electric-Modpack/releases/tag/electric-wakes-early-config-fix-v1.4.1). Source and patcher: https://github.com/florianfinn/Wakes/tree/fix/1.21.1-early-config. License: GPL-3.0, copied to licenses/wakes-reforged-early-config-fix-GPL-3.0.txt. Original work: Project8gbDeRam, Goby56 and contributors.
