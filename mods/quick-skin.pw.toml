@@ -1,0 +1,13 @@
+name = "Quick Skin"
+filename = "Quick-Skin-NeoForge-1.21.1-5.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "652dbeb2ade5b711437999c0d68e208d9dbe9e72"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10121743
+project-id = 1323980

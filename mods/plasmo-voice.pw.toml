@@ -1,0 +1,13 @@
+name = "Plasmo Voice"
+filename = "plasmovoice-neoforge-1.21.1-2.2.0-beta.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6dbb213e6a577e0bc14044f1f7424954ead15c3f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9525448
+project-id = 467028

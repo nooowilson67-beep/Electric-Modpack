@@ -1,0 +1,9 @@
+﻿mods/*.jar
+*.mrpack
+*.log
+crash-reports/
+logs/
+saves/
+screenshots/
+.DS_Store
+Thumbs.db

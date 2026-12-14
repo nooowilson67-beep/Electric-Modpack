@@ -1,0 +1,13 @@
+name = "Relics: Thirteen Flames"
+filename = "relics_thirteenflames-1.21.1-0.1.8.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "52e6976be79a02277d37752f25cc4d99caa1e73a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8984543
+project-id = 1685817

@@ -1,0 +1,13 @@
+name = "Cinematic Respawn"
+filename = "cinematic_respawn-1.21.1-neoforge-1.4.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "589126530a3b5c9a25dfb7318cbc46cc74400908"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8949514
+project-id = 1579853

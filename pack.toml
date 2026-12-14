@@ -1,0 +1,13 @@
+name = "Electric"
+author = "pukeyworm"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "b14d139eff334e810a8611edac11b89ee42030437e595d30bb4018d20c0459ea"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.264"

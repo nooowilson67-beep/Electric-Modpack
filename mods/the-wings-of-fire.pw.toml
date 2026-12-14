@@ -1,0 +1,13 @@
+name = "Wings Of Fire!"
+filename = "Wings Of Fire V1.0 - NeoForge 1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "337ce68c2cbf97d884184d594bf2d202014aa56a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7413992
+project-id = 1419633

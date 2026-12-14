@@ -1,0 +1,13 @@
+name = "Craftable Uncraftable Items"
+filename = "neoforge-1.21.1-craftableuncraftableitems-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "68f14b397551b076b85b4f83b952dc9af25ac9b8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8936094
+project-id = 1034014

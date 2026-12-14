@@ -1,0 +1,13 @@
+name = "Hearthstone Mod"
+filename = "HearthstoneMod-1.21.1-2.2.0-beta.1-NeoForge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a63e73e25b2fee207d62687e8acf755b7ad4463b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9097538
+project-id = 243491

@@ -1,0 +1,13 @@
+name = "Double Slabs"
+filename = "doubleslabs-neoforge-1.21.1-0.4.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2a7622f079aa21b9ce1f1f1d57f5aa8d9fc29620"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7417207
+project-id = 350179
