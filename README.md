@@ -54,3 +54,8 @@ The profile deliberately pins an unofficial Electric compatibility derivative in
 ### Wakes Reforged — early-config fix
 
 The profile replaces upstream Wakes Reforged 1.4.1 with an unofficial community patch by florianfinn. It fixes the early WakeHandler config read that crashes when NeoForge has not loaded the client config yet. The patch changes only WakeHandler.class in executable code and keeps the managed filename so Packwiz replaces, rather than duplicates, the original JAR. The patched binary and notice are published in the [Electric Wakes fix release](https://github.com/nooowilson67-beep/Electric-Modpack/releases/tag/electric-wakes-early-config-fix-v1.4.1). Source and patcher: https://github.com/florianfinn/Wakes/tree/fix/1.21.1-early-config. License: GPL-3.0, copied to licenses/wakes-reforged-early-config-fix-GPL-3.0.txt. Original work: Project8gbDeRam, Goby56 and contributors.
+
+
+### Platform 1.4.2 — config timing fix
+
+Electric pins an unofficial LGPL-3.0-compatible Platform 1.4.2 NeoForge build. It makes the NeoForge config adapter return the declared default only if a config value is accessed before NeoForge has loaded it; configured values are used normally afterward. VanillaBackport 1.2.2 itself remains the unmodified official JAR. The replacement class source, notice and license are in patches/platform-neoforge-1.4.2/ and licenses/Platform-LGPL-3.0.txt. The patched binary is in the [Electric Platform config-safe release](https://github.com/nooowilson67-beep/Electric-Modpack/releases/tag/electric-platform-config-safe-1.4.2). Upstream project: https://github.com/ItsBlackGear/Platform. This unofficial build is not endorsed by ItsBlackGear.

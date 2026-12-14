@@ -1,13 +1,8 @@
-name = "Platform"
+name = "Platform (Electric Config-Safe Build)"
 filename = "Platform-neoforge-1.21.1-1.4.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "38947983b65b08bffdcbbc347949a7bc5c6426e1"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 9318519
-project-id = 997634
+hash = "ea683f3110233ab8877f3d1467a4291db5901523"
+url = "https://github.com/nooowilson67-beep/Electric-Modpack/releases/download/electric-platform-config-safe-1.4.2/Platform-neoforge-1.21.1-1.4.2-Electric-config-safe.jar"

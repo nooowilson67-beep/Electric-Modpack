@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "b4e6f204f2f06951fc972684796c56f9d376545a7bee639d15865bc73b549fc7"
+hash = "d0d6eba9ee01e0be49f852ed4d0c05ee794974eb19bd221c8e8407848acaaebe"
 
 [[files]]
 file = "config/CustomNpcs.cfg"
@@ -1413,6 +1413,10 @@ file = "config/zandercore/zander_mods.json"
 hash = "9a38a5de7a2a733e5c061b3e8e657ae24b0c529779f2be8f4d05914c45022300"
 
 [[files]]
+file = "licenses/Platform-LGPL-3.0.txt"
+hash = "9e332ec38cdad9b1847879065baa07699c1b3804e8258927f523e5d816b0b145"
+
+[[files]]
 file = "licenses/icy-better-horses-BML.txt"
 hash = "9493f498ddf729b085d87ddad2c2509d980af0d9153d1a7aac72a97f1950971a"
 
@@ -2090,7 +2094,7 @@ metafile = true
 
 [[files]]
 file = "mods/platform.pw.toml"
-hash = "529739eddc795f4dec97e0bbd1eda3f03112945e7686368e384dd8ea09d4e1d0"
+hash = "cb400a65fce906286f4acc75ee5cf4502db30ebc8be08000ab3a73528c96295a"
 metafile = true
 
 [[files]]
