@@ -47,3 +47,6 @@ git push
 ```
 
 No cambiar la versión de Minecraft o NeoForge sin probar primero cliente y servidor.
+### Electric patched Icy's Better Horses
+
+The profile deliberately pins an unofficial Electric compatibility derivative instead of the upstream Modrinth file. Its binary is delivered from the [Electric Fix release](https://github.com/nooowilson67-beep/Electric-Modpack/releases/tag/electric-icys-better-horses-fix-v2.1.7), with a fixed SHA-1 in `mods/icys-better-horses.pw.toml`. The build is not official and is not affiliated with Icywhenhot. Original attribution and the Bare Minimum License v1.0 are preserved in `licenses/icy-better-horses-BML.txt`. The derivative changes `VehicleStepMixin.class` and `icys-better-horses.mixins.json` relative to upstream 2.1.7.

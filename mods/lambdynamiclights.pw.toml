@@ -1,5 +1,5 @@
 name = "LambDynamicLights"
-filename = "lambdynamiclights-4.8.12-1.21.1.jar"
+filename = "lambdynamiclights-4.8.12+1.21.1.jar"
 side = "client"
 
 [download]
