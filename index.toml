@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "260da33c7ef282ee94f83295c8dfe93b092721616824bd7960d9a7d45834353e"
+hash = "d8fb52a862287e449f744e7646775db9dda8f2d9693244d8c6580eb550830e5b"
 
 [[files]]
 file = "config/CustomNpcs.cfg"
@@ -762,7 +762,7 @@ hash = "8707588249f22525d1af5a1627f4c62b6a98b6df109e02f0906d8d8624670790"
 
 [[files]]
 file = "config/electric-third-party-notices.pw.toml"
-hash = "b1d16eee51519794322f9140178cf29d8e42b9754d697b4367813fca40fa31e5"
+hash = "203f9799a114aa5bb33d7bb2c852f70dd8db51839371e5f35bfbad2e691911be"
 metafile = true
 
 [[files]]
@@ -1443,7 +1443,7 @@ hash = "8cbb2f08849017ceabdd3bc0eec7b251b63a06e6f555bb06d740cf3dfb2cfa0b"
 
 [[files]]
 file = "licenses/github-mirror/THIRD-PARTY-NOTICES.txt"
-hash = "e5762aa0cbd4c88b7a51e522f30145bdd6c7d0fff196bad5f9f1f81cdef51f94"
+hash = "896a328b98d9419832671e77db0551f0b947ea245808717665304a823e0751d7"
 
 [[files]]
 file = "licenses/icy-better-horses-BML.txt"
@@ -2023,7 +2023,7 @@ metafile = true
 
 [[files]]
 file = "mods/lithostitched.pw.toml"
-hash = "951d178eff7589a8adad296173b4569f2bb96635b3a60f9a32eb69b6f6961820"
+hash = "fe282abb1b9266b6262b6318671e4ec6b5c5b880b220555870aeea9b81f04370"
 metafile = true
 
 [[files]]
@@ -2208,7 +2208,7 @@ metafile = true
 
 [[files]]
 file = "mods/tectonic.pw.toml"
-hash = "958dad192e3feea999b655c3eb1d6bb9fe9555b4b2813e6a941c1da15e84de7d"
+hash = "e8392c46bce3ef414b0d83a9f64c535293c69ff7e93edfab04f9e92f17a8ba18"
 metafile = true
 
 [[files]]

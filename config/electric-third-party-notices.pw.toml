@@ -1,8 +1,8 @@
 name = "Electric Third-Party License Notices"
-filename = "ELECTRIC-THIRD-PARTY-NOTICES.txt"
+filename = "ELECTRIC-THIRD-PARTY-NOTICES-1.2.txt"
 side = "both"
 
 [download]
 hash-format = "sha256"
-hash = "e5762aa0cbd4c88b7a51e522f30145bdd6c7d0fff196bad5f9f1f81cdef51f94"
-url = "https://github.com/nooowilson67-beep/Electric-Modpack/releases/download/electric-mods-github-mirror-1.21.1-2026-12-14/ELECTRIC-THIRD-PARTY-NOTICES-1.1.txt"
+hash = "896a328b98d9419832671e77db0551f0b947ea245808717665304a823e0751d7"
+url = "https://github.com/nooowilson67-beep/Electric-Modpack/releases/download/electric-worldgen-dependency-fix-mc1.21.1-2026-12-15/ELECTRIC-THIRD-PARTY-NOTICES-1.2.txt"
