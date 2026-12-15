@@ -5,9 +5,5 @@ side = "client"
 [download]
 hash-format = "sha1"
 hash = "8f0a4b2cfb30edb29742950d9a75fb4bdc05091c"
-mode = "metadata:curseforge"
 
-[update]
-[update.curseforge]
-file-id = 8841178
-project-id = 1238099
+url = "https://github.com/nooowilson67-beep/Electric-Modpack/releases/download/electric-mods-github-mirror-1.21.1-2026-12-14/immersivehotbar-1.2.2-neoforge-1.21-1.21.1.jar"

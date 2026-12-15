@@ -5,9 +5,5 @@ side = "both"
 [download]
 hash-format = "sha1"
 hash = "db15156eec4320c2997c4dd4948119472de01224"
-mode = "metadata:curseforge"
 
-[update]
-[update.curseforge]
-file-id = 8855043
-project-id = 686836
+url = "https://github.com/nooowilson67-beep/Electric-Modpack/releases/download/electric-mods-github-mirror-1.21.1-2026-12-14/tectonic-3.0.28-neoforge-21.1.jar"

@@ -1,0 +1,8 @@
+name = "Electric Third-Party License Notices"
+filename = "ELECTRIC-THIRD-PARTY-NOTICES.txt"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "b8bad31724ea06afad155ba18d4dcc49e2e7f636c4815b9436f42c6df7c0aacf"
+url = "https://github.com/nooowilson67-beep/Electric-Modpack/releases/download/electric-mods-github-mirror-1.21.1-2026-12-14/ELECTRIC-THIRD-PARTY-NOTICES.txt"

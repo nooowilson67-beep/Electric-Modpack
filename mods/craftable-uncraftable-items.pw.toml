@@ -5,4 +5,4 @@ side = "both"
 [download]
 hash-format = "sha1"
 hash = "68f14b397551b076b85b4f83b952dc9af25ac9b8"
-url = "https://edge.forgecdn.net/files/8936/094/neoforge-1.21.1-craftableuncraftableitems-1.1.0.jar"
+url = "https://github.com/nooowilson67-beep/Electric-Modpack/releases/download/electric-mods-github-mirror-1.21.1-2026-12-14/neoforge-1.21.1-craftableuncraftableitems-1.1.0.jar"

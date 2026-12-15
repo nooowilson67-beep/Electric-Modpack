@@ -5,9 +5,5 @@ side = "both"
 [download]
 hash-format = "sha1"
 hash = "5cfe835472a5c5457ae9ac192d9d7b317454d5ac"
-mode = "metadata:curseforge"
 
-[update]
-[update.curseforge]
-file-id = 8893490
-project-id = 388172
+url = "https://github.com/nooowilson67-beep/Electric-Modpack/releases/download/electric-mods-github-mirror-1.21.1-2026-12-14/geckolib-neoforge-1.21.1-4.9.3.jar"

@@ -5,9 +5,5 @@ side = "client"
 [download]
 hash-format = "sha1"
 hash = "0ba3779fc9e456d81dc96dca762ec74d336e317f"
-mode = "metadata:curseforge"
 
-[update]
-[update.curseforge]
-file-id = 9855375
-project-id = 430090
+url = "https://github.com/nooowilson67-beep/Electric-Modpack/releases/download/electric-mods-github-mirror-1.21.1-2026-12-14/respackopts-4.14.0%2B1.21.1.forge.4.jar"

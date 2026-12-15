@@ -5,9 +5,5 @@ side = "both"
 [download]
 hash-format = "sha1"
 hash = "4ac1c7223aec45382871596607d2938d616b088b"
-mode = "metadata:curseforge"
 
-[update]
-[update.curseforge]
-file-id = 9124516
-project-id = 1618019
+url = "https://github.com/nooowilson67-beep/Electric-Modpack/releases/download/electric-mods-github-mirror-1.21.1-2026-12-14/betterinventory-neoforge-1.21.1-1.4.1.jar"

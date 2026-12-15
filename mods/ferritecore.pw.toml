@@ -5,9 +5,5 @@ side = "both"
 [download]
 hash-format = "sha1"
 hash = "9563692efb708b6b568df27a01ec52f6311928ef"
-mode = "metadata:curseforge"
 
-[update]
-[update.curseforge]
-file-id = 7524151
-project-id = 429235
+url = "https://github.com/nooowilson67-beep/Electric-Modpack/releases/download/electric-mods-github-mirror-1.21.1-2026-12-14/ferritecore-7.0.3-neoforge.jar"

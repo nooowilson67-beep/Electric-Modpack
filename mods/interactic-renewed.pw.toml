@@ -5,9 +5,4 @@ side = "both"
 [download]
 hash-format = "sha1"
 hash = "1f25fabc5c689ade53ba3e47ab2bdc8319c8da80"
-url = "https://cdn.modrinth.com/data/BM12h14f/versions/b0a48VF8/interactic-renewed-neoforge-0.2.3%2B1.21.1.jar"
-
-[update]
-[update.modrinth]
-mod-id = "BM12h14f"
-version = "b0a48VF8"
+url = "https://github.com/nooowilson67-beep/Electric-Modpack/releases/download/electric-mods-github-mirror-1.21.1-2026-12-14/interactic-renewed-neoforge-0.2.3%2B1.21.1.jar"

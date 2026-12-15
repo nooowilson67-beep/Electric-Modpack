@@ -5,9 +5,5 @@ side = "both"
 [download]
 hash-format = "sha1"
 hash = "2f1c92fef7eafe5c2db19fe540433a39e30f93f2"
-mode = "metadata:curseforge"
 
-[update]
-[update.curseforge]
-file-id = 8874285
-project-id = 1667264
+url = "https://github.com/nooowilson67-beep/Electric-Modpack/releases/download/electric-mods-github-mirror-1.21.1-2026-12-14/gofish-neoforge-1.21-2.0.1.jar"

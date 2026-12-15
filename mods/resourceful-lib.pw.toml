@@ -5,9 +5,5 @@ side = "both"
 [download]
 hash-format = "sha1"
 hash = "24389c8e48ff0e8594e4686b750c494c66a5f8df"
-mode = "metadata:curseforge"
 
-[update]
-[update.curseforge]
-file-id = 5973188
-project-id = 570073
+url = "https://github.com/nooowilson67-beep/Electric-Modpack/releases/download/electric-mods-github-mirror-1.21.1-2026-12-14/resourcefullib-neoforge-1.21-3.0.12.jar"

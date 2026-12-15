@@ -5,9 +5,5 @@ side = "client"
 [download]
 hash-format = "sha1"
 hash = "0d95bb7f781d9a0b513c0f7ec875a36b1bca16f4"
-mode = "metadata:curseforge"
 
-[update]
-[update.curseforge]
-file-id = 8949578
-project-id = 1245453
+url = "https://github.com/nooowilson67-beep/Electric-Modpack/releases/download/electric-mods-github-mirror-1.21.1-2026-12-14/immersiveoverlays-1.8.5%2B1.21.1-neoforge.jar"

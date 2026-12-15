@@ -5,9 +5,4 @@ side = "both"
 [download]
 hash-format = "sha1"
 hash = "99a259b1dc69464ac05989498ccfeb4ef508498e"
-url = "https://cdn.modrinth.com/data/6sBal2zT/versions/wAYTs3Wq/extractinator-neoforge-1.21.1-3.1.0-alpha.2.jar"
-
-[update]
-[update.modrinth]
-mod-id = "6sBal2zT"
-version = "wAYTs3Wq"
+url = "https://github.com/nooowilson67-beep/Electric-Modpack/releases/download/electric-mods-github-mirror-1.21.1-2026-12-14/extractinator-neoforge-1.21.1-3.1.0-alpha.2.jar"

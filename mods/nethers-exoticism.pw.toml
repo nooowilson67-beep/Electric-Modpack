@@ -5,9 +5,5 @@ side = "client"
 [download]
 hash-format = "sha1"
 hash = "ae3ac7da395b11799bc61ddad1ea10e4e55504a4"
-mode = "metadata:curseforge"
 
-[update]
-[update.curseforge]
-file-id = 5826015
-project-id = 486029
+url = "https://github.com/nooowilson67-beep/Electric-Modpack/releases/download/electric-mods-github-mirror-1.21.1-2026-12-14/nether-s-exoticism-1.21.1-1.2.9.jar"

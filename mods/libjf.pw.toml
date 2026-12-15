@@ -5,9 +5,5 @@ side = "client"
 [download]
 hash-format = "sha1"
 hash = "0c7fb65f2e0d2c9e9888381df31e191d6a0e39f5"
-mode = "metadata:curseforge"
 
-[update]
-[update.curseforge]
-file-id = 9855414
-project-id = 482600
+url = "https://github.com/nooowilson67-beep/Electric-Modpack/releases/download/electric-mods-github-mirror-1.21.1-2026-12-14/libjf-3.17.7%2Bforge.jar"

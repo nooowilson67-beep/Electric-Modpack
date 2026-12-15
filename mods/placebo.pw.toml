@@ -5,9 +5,5 @@ side = "both"
 [download]
 hash-format = "sha1"
 hash = "007d52a42020a331d5272495f6d676e0ad1a2c13"
-mode = "metadata:curseforge"
 
-[update]
-[update.curseforge]
-file-id = 9153039
-project-id = 283644
+url = "https://github.com/nooowilson67-beep/Electric-Modpack/releases/download/electric-mods-github-mirror-1.21.1-2026-12-14/Placebo-1.21.1-9.9.4.jar"

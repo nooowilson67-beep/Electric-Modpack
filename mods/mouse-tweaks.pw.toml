@@ -5,9 +5,5 @@ side = "client"
 [download]
 hash-format = "sha1"
 hash = "6dae57f4f50f7808d2ed9a18f6cd1c0d4640c6bc"
-mode = "metadata:curseforge"
 
-[update]
-[update.curseforge]
-file-id = 5637846
-project-id = 60089
+url = "https://github.com/nooowilson67-beep/Electric-Modpack/releases/download/electric-mods-github-mirror-1.21.1-2026-12-14/MouseTweaks-neoforge-mc1.21-2.26.1.jar"
